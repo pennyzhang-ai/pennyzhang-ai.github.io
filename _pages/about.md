@@ -36,7 +36,3 @@ Alongside my technical work, I independently manage stakeholder engagement for m
 I hold a PhD in Machine Learning from Monash University, with research focused on Bayesian networks and decision trees.
 
 More recently, I’ve been expanding into Generative AI and LLM applications, including AI agents, prompt engineering and personalised AI experiences. I’m particularly interested in combining strong ML foundations, production engineering and emerging AI capabilities to solve meaningful business problems.
-
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
-
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
