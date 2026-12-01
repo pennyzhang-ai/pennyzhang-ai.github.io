@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: <a href='#'>Data Scientist · PhD in Machine Learning · Forecasting · Applied AI</a> 
 
