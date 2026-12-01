@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://pennyzhang-ai.github.io/portfolio/sitemap.xml
+Sitemap: https://pennyzhang-ai.github.io/sitemap.xml
