@@ -1,6 +1,6 @@
 ---
 layout: page
-title: work experience
+title: Work Experience
 permalink: /experience/
 nav: true
 nav_order: 3
