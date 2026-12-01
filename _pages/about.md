@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: <a href='#'>Data Scientist · PhD in Machine Learning · Forecasting · Applied AI</a> 
 
 profile:
   align: right
